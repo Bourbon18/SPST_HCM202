@@ -135,7 +135,7 @@ export default function StorytellingSection() {
   return (
     <section
       id="boi-canh"
-      ref={(el) => {
+      ref={(el: HTMLDivElement | null) => {
         (ref as React.MutableRefObject<HTMLDivElement | null>).current = el;
         (sectionRef as React.MutableRefObject<HTMLDivElement | null>).current = el;
       }}
